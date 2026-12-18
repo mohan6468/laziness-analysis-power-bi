@@ -1,130 +1,176 @@
-Workforce Productivity & Laziness Analysis | Power BI
+# Workforce Productivity & Laziness Analysis | Power BI
 
-[![Power BI](https://img.shields.io/badge/Tool-Power%20BI-yellow?logo=powerbi)](https://powerbi.microsoft.com/)
-[![DAX](https://img.shields.io/badge/Analysis-DAX-blue)](https://learn.microsoft.com/en-us/dax/)
-[![Status](https://img.shields.io/badge/Status-Portfolio%20Project-informational)]()
+![Power BI](https://img.shields.io/badge/Tool-Power%20BI-yellow?logo=powerbi)
+![DAX](https://img.shields.io/badge/Analysis-DAX-blue)
+![Portfolio Project](https://img.shields.io/badge/Status-Portfolio%20Project-informational)
 
-An interactive Power BI project designed to explore employee work patterns, productivity indicators, idle time, break time, and the assignment-defined **Laziness Index** for a fictional organization, WorkSmart Pvt Ltd.
+An interactive Business Intelligence project designed to analyze employee productivity, workplace behaviour, and activity patterns using Microsoft Power BI. This project explores the assignment-defined **Laziness Index** for a fictional organization, WorkSmart Pvt Ltd, and transforms workforce activity data into meaningful analytical insights.
 
-> Important: “Laziness” is the label used in the supplied assignment. It is an analytical proxy based on recorded activity indicators, not a judgement about an employee's character or effort. Interpret results in context and avoid using a single metric for employment decisions.
+> **Important:** "Laziness" is the terminology used in the supplied assignment. The index is an analytical proxy based on recorded activity indicators, not a judgement about an employee's character or effort. Results should always be interpreted in context.
 
-Dashboard preview
+---
 
-Add screenshots exported from your own Power BI report to the `screenshots/` folder, then uncomment or update the image links below.
+## 📊 Dashboard Preview
 
-<!--
+### 1. Workforce Productivity Overview
 ![Workforce Productivity Overview](screenshots/dashboard-overview.png)
-![HR Insights and Advanced Analytics](screenshots/hr-insights.png)
+
+### 2. HR Insights & Advanced Analytics
+![HR Insights](screenshots/hr-insights.png)
+
+### 3. Decomposition Tree
 ![Decomposition Tree](screenshots/decomposition-tree.png)
--->
 
-Screenshots are not included yet. Replace this note with images captured from the final PBIX report.*
+---
 
-Business context
+## 🏢 Business Context
 
-The supplied assignment describes an HR analytics use case for WorkSmart Pvt Ltd. The stated objective is to analyze employee productivity and identify patterns associated with higher idle time and lower task completion. The assignment describes 200 employee weekly activity records collected over one month.
+The HR department of WorkSmart Pvt Ltd wants to analyze employee productivity and identify patterns in workplace activity.
 
-Project objectives
+The assignment describes 200 employee activity records collected over one month. Each record represents an employee's weekly activity summary.
 
-- Compare the Laziness Index across departments.
-- Examine productivity categories by work mode (WFH / Office).
-- Review task completion, idle time, break time, and social-media usage indicators.
-- Explore relationships between login hours, tasks completed, and missed deadlines.
-- Support HR investigation with employee-level and decomposition analysis.
-- Explore a reduced-break-time scenario using a What-If parameter, if enabled in the report.
+The project uses Power BI to consolidate employee activity indicators, compare productivity patterns, and help identify areas that may require further HR investigation.
 
-Tools and skills
+## 🎯 Project Objectives
 
-- Power BI Desktop — report design and interactive visualizations
-- Power Query — data import and preparation (as applicable in the PBIX)
-- DAX — calculated columns, measures, dynamic titles, and scenario calculations (as implemented)
-- Data storytelling — translating workforce metrics into questions for HR review
+- Analyze the Laziness Index across different departments.
+- Compare employee productivity between WFH and Office work modes.
+- Evaluate task completion rates and missed deadlines.
+- Examine idle time, break duration, and social media usage.
+- Explore relationships between login hours and completed tasks.
+- Identify employees and departments requiring further investigation.
+- Simulate reduced break time using What-If analysis.
 
-Report pages
+## 🛠️ Technologies Used
 
-The uploaded PBIX contains these report pages:
+| Technology | Application |
+|---|---|
+| Microsoft Power BI | Interactive dashboard development |
+| Power Query | Data cleaning and transformation |
+| DAX | Calculated columns, measures and analytical calculations |
+| Data Visualization | KPI cards, charts and interactive reports |
+| Business Intelligence | Workforce analysis and insight generation |
 
-1. Workforce Productivity Overview — overview page for workforce productivity metrics.
-2. HR Insights & Advanced Analytics — deeper HR-oriented analysis.
-3. Decomposition Tree — decomposition-tree analysis page.
+## 📈 Key Performance Indicators
 
-The exact visuals and interactions should be reviewed in Power BI Desktop.
+The assignment specifies the following KPI cards:
 
-Assignment-defined analytical scope
-
-The assignment asks for the following KPI cards:
 - Total Employees
 - Average Laziness Index
-- Average Completion %
+- Average Completion Percentage
 - High Laziness Employees
 
-It also specifies:
-- Laziness Index by Department (bar chart)
-- Work Mode vs Productivity Category (stacked column)
-- Productivity Category Distribution (pie chart)
-- Login Hours vs Tasks Completed, with Social Media Usage as bubble size (scatter plot)
-- Top 10 employees by Laziness Index (table)
-- Department, Work Mode, and Salary Level slicers
+## 📊 Dashboard Visualizations
 
-Advanced tasks listed in the assignment include a DAX dynamic title, conditional formatting, an employee details drillthrough page, a decomposition tree, and a What-If parameter for reduced break time.
+The required analytical visuals include:
 
-Productivity category thresholds
+| Visualization | Purpose |
+|---|---|
+| Bar Chart | Laziness Index by Department |
+| Stacked Column Chart | Work Mode vs Productivity Category |
+| Pie Chart | Productivity Category Distribution |
+| Scatter Plot | Login Hours vs Tasks Completed |
+| Employee Table | Top 10 employees by Laziness Index |
+| Slicers | Department, Work Mode and Salary Level |
 
-The supplied assignment states these categories:
-- Productive: index below 0.25
-- Moderate: 0.25 to 0.40
-- High Laziness: 0.40 is shown as the high-laziness threshold in the assignment
+The scatter plot also uses Social Media Usage as the bubble-size indicator.
 
-The assignment wording at the 0.40 boundary is not fully explicit. Confirm the exact comparison operators used in the PBIX DAX before interpreting employees whose index equals 0.40.
+## 🚀 Advanced Power BI Features
 
-Repository contents
+The assignment includes the following advanced requirements:
 
-Laziness-analysis-power-bi/
+- Dynamic Titles using DAX.
+- Conditional Formatting for Laziness Index.
+- Employee Details Drillthrough.
+- Decomposition Tree for analyzing potential laziness drivers.
+- What-If Parameter to simulate reduced break time.
+
+## 📑 Productivity Categories
+
+The supplied assignment defines these categories:
+
+| Laziness Index | Productivity Category |
+|---|---|
+| Below 0.25 | Productive |
+| 0.25 – 0.40 | Moderate |
+| 0.40 threshold | High Laziness |
+
+The exact comparison operators at the 0.40 boundary should be verified against the DAX implementation.
+
+## 🔍 Business Questions Explored
+
+The project addresses seven analytical questions:
+
+1. Which department has the highest average laziness?
+2. Is WFH more associated with laziness?
+3. Does salary level impact productivity?
+4. What is the relationship between social media usage and missed deadlines?
+5. Who are the five most productive employees?
+6. Is meeting attendance affecting task completion?
+7. Which department needs HR intervention?
+
+Actual findings should be documented after validating the report results.
+
+## 📂 Repository Structure
+
+```text
+laziness-analysis-power-bi/
+│
 ├── README.md
 ├── DESCRIPTION.txt
 ├── .gitignore
+│
 ├── dashboard/
 │   └── Laziness_Analysis.pbix
+│
 ├── documentation/
 │   ├── Assignment_Requirements.pdf
 │   ├── PROJECT_OVERVIEW.md
 │   ├── DASHBOARD_GUIDE.md
 │   ├── DATA_DICTIONARY.md
 │   └── ANALYTICAL_QUESTIONS.md
+│
 └── screenshots/
+    ├── dashboard-overview.png
+    ├── hr-insights.png
+    ├── decomposition-tree.png
     └── README.md
+```
 
-How to open the dashboard
+## 💻 How to Open the Dashboard
 
-1. Download `dashboard/Laziness_Analysis.pbix`.
-2. Open it using Microsoft Power BI Desktop.
-3. If Power BI requests a source file, reconnect the dataset using the correct local source path.
-4. Refresh the data if the source is available.
-5. Review all report pages and interact with the slicers and visuals.
+1. Navigate to the `dashboard` folder.
+2. Download `Laziness_Analysis.pbix`.
+3. Open the file using Microsoft Power BI Desktop.
+4. Reconnect the dataset if Power BI requests its source location.
+5. Refresh the data if the source is available.
+6. Explore the report pages, slicers and interactive visualizations.
 
-Data and interpretation notes
+## 📌 Data and Interpretation Notes
 
-- The assignment describes 200 records; validate the actual row count in the final model.
-- The supplied assignment PDF is included in `documentation/`.
-- Do not publish confidential or personally identifiable employee data.
-- If the dataset is synthetic or generated for practice, state that clearly in the repository.
-- Add the dataset's source and license before publishing it separately.
-- Validate DAX definitions and report outputs in Power BI before using numerical claims in a portfolio or interview.
+- The assignment describes 200 employee activity records.
+- The original assignment requirements are available in the documentation folder.
+- Dataset characteristics and calculations should be validated against the actual model.
+- Do not publish confidential or personally identifiable employee information.
+- State the dataset source and license before redistributing it.
+- Correlation between activity indicators does not establish causation.
 
-Future improvements
+## 🔮 Future Improvements
 
-- Add final dashboard screenshots.
-- Document the exact Laziness Index and Task Completion % DAX expressions.
-- Add a concise findings section with verified values from the report.
-- Include a data-source note and dataset license.
-- Add a short demo video or GIF showing report interactions.
+- Add verified business findings and recommendations.
+- Document important DAX formulas.
+- Improve dashboard interactivity and user experience.
+- Include a project demonstration video.
+- Add further employee productivity analysis.
 
-Author
+## 👨‍💻 Author
 
-Mohana Raghavendra Doppalapudi
+**Mohana Raghavendra Doppalapudi**
 
 - GitHub: [@mohan6468](https://github.com/mohan6468)
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: Add your LinkedIn profile URL.
 
+---
 
-If you find this project useful, consider giving the repository a ⭐.
+⭐ If you find this project useful, consider giving this repository a star!
+
